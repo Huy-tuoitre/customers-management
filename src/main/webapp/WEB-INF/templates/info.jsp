@@ -67,23 +67,25 @@
 <body>
 <div class="customer-info-container">
     <h2>Customer Information</h2>
+    <form action="${pageContext.request.contextPath}/customers/update"  method="post">
     <p>
         <strong>Id:</strong>
-        <input type="text" value="<c:out value="${customer.id}"/>" readonly>
+        <input type="text" name="id" value="<c:out value="${customer.id}"/>" readonly>
     </p>
     <p>
         <strong>Name:</strong>
-        <input type="text" value="<c:out value="${customer.name}"/>">
+        <input type="text" name="name" value="<c:out value="${customer.name}"/>">
     </p>
     <p>
         <strong>Email:</strong>
-        <input type="text" value="<c:out value="${customer.email}"/>">
+        <input type="text" name="email" value="<c:out value="${customer.email}"/>">
     </p>
     <p>
         <strong>Address:</strong>
-        <input type="text" value="<c:out value="${customer.address}"/>">
+        <input type="text" name="address" value="<c:out value="${customer.address}"/>">
     </p>
     <button>Update</button>
+    </form>
 </div>
 <p><a href="${pageContext.request.contextPath}/customers">Back to list</a></p>
 </body>
